@@ -1,0 +1,16 @@
+@URL = https://0icvhmh1q9.execute-api.us-east-1.amazonaws.com
+
+### Get Home Route
+
+GET {{URL}}
+
+### Create Profile Route
+POST {{URL}}/profile
+Content-Type: application/json
+
+{
+  "username" :"shakeAndBake"
+}
+
+### Welcome Route
+GET {{URL}}/welcome
